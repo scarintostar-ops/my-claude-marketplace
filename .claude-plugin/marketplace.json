@@ -1,0 +1,15 @@
+{
+  "name": "my-claude-marketplace",
+  "owner": { "name": "scarintostar-ops" },
+  "metadata": { "description": "Personal Claude Code plugin marketplace" },
+  "plugins": [
+    {
+      "name": "html-ppt",
+      "description": "HTML 프레젠테이션 스킬 (한국어 최적화 포크, aiden-44/html-ppt-skill)",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/aiden-44/html-ppt-skill.git"
+      }
+    }
+  ]
+}
